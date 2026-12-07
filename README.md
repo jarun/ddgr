@@ -289,13 +289,17 @@ includes suggestions-enabled search plugins for a variety of websites using
 
 ### Sponsors
 
+<a href="https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=ddgr_github_sponsorship" target="_blank">
+<img width="25%" height="auto" alt="Byteful" src="https://github.com/user-attachments/assets/6223e2e4-0712-4c4a-9529-135ab21cc8a3" />
+</a>
+
+Byteful supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools. Use code DDGR10: 10% off residential proxies. Join [here](https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=ddgr_github_sponsorship).
+
 <a href="https://proxy-seller.com/?partner=1481B868D09E45A6" target="_blank">
 <img width="25%" height="auto" alt="Proxy-Seller" src="https://github.com/user-attachments/assets/ff4b2761-c247-4e46-9e72-71b341b1fd96" />
 </a>
 
-Proxy-Seller gives you reliable proxy infrastructure for any workflow: private residential, mobile (4G/5G/LTE), ISP, and datacenter IPv4/IPv6 proxies, all with HTTP(S) and SOCKS5 support. Tap into 47M+ residential IPs across 220+ locations, target exactly the country, city, or ISP you need, and count on 99.7% uptime backed by 24/7 support. Get 15% off with promo code **`JARUN`**.
-
-Join [here](https://proxy-seller.com/?partner=1481B868D09E45A6).
+Proxy-Seller gives you reliable proxy infrastructure for any workflow: private residential, mobile (4G/5G/LTE), ISP, and datacenter IPv4/IPv6 proxies, all with HTTP(S) and SOCKS5 support. Tap into 47M+ residential IPs across 220+ locations, target exactly the country, city, or ISP you need, and count on 99.7% uptime backed by 24/7 support. Get 15% off with promo code **`JARUN`**. Join [here](https://proxy-seller.com/?partner=1481B868D09E45A6).
 
 ### Collaborators
 
