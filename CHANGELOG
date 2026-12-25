@@ -1,5 +1,5 @@
 ddgr v2.3
-2026-12-13
+2026-12-25
 
 - Fix `--complete` crashing with a TypeError on a list context manager
 - Exit with code 1 on HTTP errors
