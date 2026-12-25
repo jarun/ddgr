@@ -71,7 +71,7 @@ except ValueError:
 
 # Constants
 
-_VERSION_ = '2.2'
+_VERSION_ = '2.3'
 
 COLORMAP = {k: '\x1b[%sm' % v for k, v in {
     'a': '30', 'b': '31', 'c': '32', 'd': '33',
@@ -2031,7 +2031,12 @@ def completer_fetch_completions(prefix):
 
 def completer_run(prefix):
     if prefix:
-        completions = completer_fetch_completions('+'.join(prefix.split()))
+        # Completion is best-effort: never fail (or print a traceback)
+        # just because the autocomplete request failed.
+        try:
+            completions = completer_fetch_completions('+'.join(prefix.split()))
+        except Exception:
+            completions = []
         if completions:
             print('\n'.join(completions))
     sys.exit(0)

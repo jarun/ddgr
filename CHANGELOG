@@ -1,3 +1,17 @@
+ddgr v2.3
+2026-12-13
+
+- Fix `--complete` crashing with a TypeError on a list context manager
+- Exit with code 1 on HTTP errors
+- Fix `--site` search syntax
+- Handle URLs containing Unicode characters
+- Add `--instant` to retrieve only an instant answer
+- Read search keywords from standard input when piped
+- Prefer `wl-copy` under Wayland; allow clipboard wrappers to write to stdout
+- Support Python 3.15; drop Python 3.10 and older
+
+-------------------------------------------------------------------------------
+
 ddgr v2.2
 2023-12-29
 
